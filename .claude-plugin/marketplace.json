@@ -1,0 +1,14 @@
+{
+  "name": "atelier-pub-ia",
+  "owner": {
+    "name": "Nolan Brill"
+  },
+  "plugins": [
+    {
+      "name": "atelier-pub",
+      "source": "./",
+      "description": "Atelier guidé en français : créer une marque puis sa publicité vidéo avec Claude Code ou Codex."
+    }
+  ],
+  "description": "Les ateliers IA de Nolan Brill : skills guidées en français."
+}

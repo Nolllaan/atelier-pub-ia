@@ -1,0 +1,92 @@
+<!doctype html>
+<!-- Gabarit de planche de direction artistique. Remplace tout ce qui est entre accolades, les 5 couleurs (--c1 à --c5),
+     les deux polices (lien Google Fonts + --titre + --texte), puis ouvre le fichier dans le navigateur. -->
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{Nom} · direction artistique</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family={Police+Titre}:wght@400;700;800&family={Police+Texte}:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --c1: #1d1b2e; /* {rôle : fond sombre} */
+    --c2: #f6f1e9; /* {rôle : fond clair} */
+    --c3: #e4572e; /* {rôle : accent} */
+    --c4: #f3a712; /* {rôle : accent 2} */
+    --c5: #6c8ead; /* {rôle : couleur douce} */
+    --titre: "{Police Titre}", Georgia, serif;
+    --texte: "{Police Texte}", system-ui, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--c2); color: var(--c1); font-family: var(--texte); }
+  .page { max-width: 1320px; margin: 0 auto; padding: 64px 56px 80px; display: grid; grid-template-columns: 1fr 360px; gap: 56px; }
+  .kicker { font-size: 14px; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--c3); }
+  h1 { font-family: var(--titre); font-size: clamp(64px, 9vw, 128px); line-height: .9; margin: 14px 0 18px; letter-spacing: -.02em; }
+  .promesse { font-size: 26px; line-height: 1.35; max-width: 640px; margin: 0 0 40px; }
+  h2 { font-family: var(--titre); font-size: 30px; margin: 44px 0 16px; }
+  .palette { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; }
+  .pastille { border-radius: 18px; height: 150px; padding: 14px; display: flex; flex-direction: column; justify-content: flex-end; font-size: 13px; font-weight: 600; box-shadow: inset 0 0 0 1px rgba(0,0,0,.08); }
+  .pastille b { font-size: 15px; font-family: ui-monospace, Menlo, monospace; }
+  .ambiance { display: flex; gap: 12px; flex-wrap: wrap; }
+  .ambiance span { font-family: var(--titre); font-size: 34px; padding: 10px 24px; border-radius: 999px; background: var(--c1); color: var(--c2); }
+  .typo { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  .typo div { background: #fff; border-radius: 20px; padding: 22px 26px; }
+  .typo .gros { font-family: var(--titre); font-size: 56px; line-height: 1; }
+  .typo .texte { font-size: 18px; line-height: 1.5; }
+  .typo small { display: block; margin-top: 10px; color: var(--c5); font-weight: 600; }
+  .ton { font-family: var(--titre); font-size: 34px; line-height: 1.25; border-left: 6px solid var(--c3); padding: 6px 0 6px 24px; }
+  .images { font-size: 18px; line-height: 1.55; background: #fff; border-radius: 20px; padding: 22px 26px; }
+  .tel { position: sticky; top: 40px; align-self: start; width: 360px; aspect-ratio: 9 / 16; border-radius: 44px; background: var(--c1); padding: 14px; box-shadow: 0 40px 80px -30px rgba(0,0,0,.5); }
+  .ecran { position: relative; height: 100%; border-radius: 32px; overflow: hidden; background: linear-gradient(160deg, var(--c5), var(--c1)); color: var(--c2); display: flex; flex-direction: column; justify-content: space-between; padding: 34px 26px; }
+  .ecran .accroche { font-family: var(--titre); font-size: 40px; line-height: 1; }
+  .ecran .accroche em { color: var(--c4); font-style: normal; }
+  .ecran .cta { align-self: flex-start; background: var(--c3); color: #fff; font-weight: 700; border-radius: 999px; padding: 12px 22px; font-size: 16px; }
+  .ecran .nom { font-family: var(--titre); font-size: 22px; opacity: .85; }
+  .legende { text-align: center; font-size: 13px; margin-top: 12px; color: var(--c5); }
+  @media (max-width: 900px) { .page { grid-template-columns: 1fr; } .tel { position: static; margin: 0 auto; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <main>
+    <div class="kicker">Direction artistique · {secteur}</div>
+    <h1>{Nom}</h1>
+    <p class="promesse">{La promesse de la marque, en une phrase.}</p>
+
+    <h2>Palette</h2>
+    <div class="palette">
+      <div class="pastille" style="background:var(--c1);color:var(--c2)"><span>{rôle}</span><b>#1d1b2e</b></div>
+      <div class="pastille" style="background:var(--c2)"><span>{rôle}</span><b>#f6f1e9</b></div>
+      <div class="pastille" style="background:var(--c3);color:#fff"><span>{rôle}</span><b>#e4572e</b></div>
+      <div class="pastille" style="background:var(--c4)"><span>{rôle}</span><b>#f3a712</b></div>
+      <div class="pastille" style="background:var(--c5);color:#fff"><span>{rôle}</span><b>#6c8ead</b></div>
+    </div>
+
+    <h2>Ambiance</h2>
+    <div class="ambiance"><span>{mot 1}</span><span>{mot 2}</span><span>{mot 3}</span></div>
+
+    <h2>Typographie</h2>
+    <div class="typo">
+      <div><div class="gros">Aa {Nom}</div><small>Titres · {Police Titre}</small></div>
+      <div><div class="texte">{Une phrase de texte courant dans le ton de la marque, pour voir la police de texte en situation.}</div><small>Texte · {Police Texte}</small></div>
+    </div>
+
+    <h2>Le ton, en une phrase</h2>
+    <p class="ton">« {Une phrase d'exemple dans le ton de voix.} »</p>
+
+    <h2>Style des images</h2>
+    <div class="images">{Photo ou illustration, lumière, cadrage, couleurs dominantes, ce qu'on ne montre jamais.}</div>
+  </main>
+
+  <aside>
+    <div class="tel"><div class="ecran">
+      <div class="nom">{Nom}</div>
+      <div class="accroche">{Accroche de la pub,} <em>{mot fort}</em></div>
+      <div class="cta">{Appel à l'action}</div>
+    </div></div>
+    <div class="legende">Aperçu d'une image de la pub, format 9:16</div>
+  </aside>
+</div>
+</body>
+</html>

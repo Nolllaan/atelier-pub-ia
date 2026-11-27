@@ -1,0 +1,7 @@
+{
+  "name": "atelier-pub",
+  "description": "Atelier guidé en français : créer une marque (fictive ou réelle) puis sa publicité vidéo avec Claude Code ou Codex.",
+  "version": "1.0.0",
+  "author": { "name": "Nolan Brill" },
+  "license": "MIT"
+}
