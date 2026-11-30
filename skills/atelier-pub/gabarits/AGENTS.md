@@ -20,6 +20,6 @@
 - `marque/identite.md` : avant d'écrire un texte sur la marque.
 - `marque/cible.md` : avant de choisir un message ou un réseau.
 - `marque/ton-de-voix.md` : avant d'écrire quoi que ce soit.
-- `marque/charte.md` : avant tout visuel ou montage.
+- `marque/DA.md` : avant tout visuel ou montage.
 - `campagne/brief-pub.md`, `campagne/script.md`, `campagne/storyboard.md` : pour la publicité.
 - `suivi.md` : au début de chaque session, pour savoir où on en est ; à mettre à jour à la fin.

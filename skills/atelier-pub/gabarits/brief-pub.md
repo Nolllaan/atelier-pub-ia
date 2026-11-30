@@ -7,4 +7,4 @@
 - **Idée** : {le concept en 2 lignes}
 - **Accroche (2 premières secondes)** : {…}
 - **Appel à l'action** : {…}
-- **Contraintes** : charte de `marque/charte.md`, ton de `marque/ton-de-voix.md`, {autres}
+- **Contraintes** : charte de `marque/DA.md`, ton de `marque/ton-de-voix.md`, {autres}

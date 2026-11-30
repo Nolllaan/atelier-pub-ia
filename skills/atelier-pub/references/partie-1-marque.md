@@ -9,7 +9,7 @@ publicité, prêt à être fabriqué en partie 2.
 | 2. L'identité | 8 min | `marque/identite.md` |
 | 3. La cible | 7 min | `marque/cible.md` |
 | 4. Le ton de voix | 6 min | `marque/ton-de-voix.md` |
-| 5. La direction artistique | 12 min | `marque/charte.md` et `marque/planche-da.html` |
+| 5. La direction artistique | 12 min | `marque/DA.md` et `marque/planche-da.html` |
 | 6. Le brief de la pub | 7 min | `campagne/brief-pub.md` |
 | 7. Le script, plan par plan | 9 min | `campagne/script.md` et `campagne/storyboard.md` |
 | 8. Le bilan | 2 min | `suivi.md` à jour, `AGENTS.md` complété |
@@ -66,7 +66,7 @@ C'est l'étape la plus visuelle : prends le temps de bien la faire.
 4. Le style des images : photo ou illustration, lumière, cadrage, ce qu'on ne montre jamais.
 5. Le logo : si elle n'en a pas, propose un logo texte simple (nom dans la police de titre) ; pas besoin de plus.
 
-Écris `marque/charte.md`, puis crée `marque/planche-da.html` en partant de `gabarits/planche-da.html` : remplace les
+Écris `marque/DA.md`, puis crée `marque/planche-da.html` en partant de `gabarits/planche-da.html` : remplace les
 couleurs, les polices (liens Google Fonts), le nom, la promesse, les 3 mots d'ambiance, une phrase dans le ton, et la
 description du style d'image. Ouvre-la dans le navigateur. Demande : « Ça te ressemble ? Qu'est-ce que tu changes ? »
 Une seule passe de corrections, puis on avance.

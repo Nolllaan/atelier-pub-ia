@@ -1,6 +1,6 @@
 ---
 name: atelier-pub
-description: Anime un atelier guidé, en français, pour créer une marque (fictive ou réelle) puis sa publicité vidéo avec Claude Code ou Codex. Partie 1 « marque » (environ 1 h) - identité, cible, ton, direction artistique, brief et script de la pub, rangés dans un vrai dossier de projet. Partie 2 « pub » (environ 1 h) - visuels générés par IA, voix off, musique, montage (CapCut ou HyperFrames), export et démo. À utiliser quand l'utilisateur tape /atelier-pub, « lance l'atelier », « atelier 1 », « atelier 2 », « on fait la pub », ou veut créer une marque et sa publicité pas à pas.
+description: Anime un atelier guidé, en français, pour créer une marque (fictive ou réelle) puis sa publicité vidéo avec Claude Code ou Codex. Partie 1 « marque » (environ 1 h) - identité, cible, ton, direction artistique, brief et script de la pub, rangés dans un vrai dossier de projet. Partie 2 « pub » (environ 1 h) - visuels générés par IA, voix off, musique, montage (CapCut ou HyperFrames), export et démo. À utiliser quand l'utilisateur tape /atelier-pub, « lance l'atelier », « atelier 1 », « atelier 2 », « on fait la pub », « lance la partie 2 », ou veut créer une marque et sa publicité pas à pas.
 ---
 
 # Atelier pub IA : de la marque à la publicité vidéo
@@ -56,7 +56,7 @@ minuscules avec des tirets). Structure, et rôle de chaque fichier :
     identite.md          mission, valeurs, promesse, ce qui la rend unique
     cible.md             la personne visée : qui, besoins, freins, où la toucher
     ton-de-voix.md       à dire, à éviter, 3 phrases d'exemple
-    charte.md            couleurs (codes hex), polices, style des images, logo
+    DA.md                couleurs (codes hex), polices, style des images, logo
     planche-da.html      la planche de direction artistique, à ouvrir dans le navigateur
   campagne/
     brief-pub.md         objectif, réseau, format, durée, message, appel à l'action

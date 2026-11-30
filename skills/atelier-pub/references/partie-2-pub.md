@@ -3,7 +3,7 @@
 À la fin, elle a une publicité vidéo verticale de 20 à 30 secondes, fidèle à sa charte, exportée dans `livrables/`, et
 une démo de 2 minutes prête à présenter.
 
-Au début : lis `AGENTS.md`, `suivi.md`, `marque/charte.md`, `campagne/script.md` et `campagne/storyboard.md`, puis
+Au début : lis `AGENTS.md`, `suivi.md`, `marque/DA.md`, `campagne/script.md` et `campagne/storyboard.md`, puis
 résume en 3 lignes la pub qu'on va fabriquer. Si la partie 1 n'est pas faite, propose une version express (10 min : nom,
 cible, 5 couleurs, script de 5 plans) avant de continuer.
 
