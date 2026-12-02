@@ -7,7 +7,10 @@ Au début : lis `AGENTS.md`, `suivi.md`, `marque/DA.md`, `campagne/script.md` et
 résume en 3 lignes la pub qu'on va fabriquer. Si la partie 1 n'est pas faite, propose une version express (10 min : nom,
 cible, 5 couleurs, script de 5 plans) avant de continuer.
 
-| Étape | Durée | Ce qui sort |
+Les durées sont des repères pour toi : ne les annonce pas. Note l'heure de début de la partie 2 dans `suivi.md` et
+regarde l'heure à la fin de chaque étape (voir SKILL.md).
+
+| Étape | Repère | Ce qui sort |
 |---|---|---|
 | 1. Le choix du montage | 3 min | la voie choisie dans `suivi.md` |
 | 2. Les visuels | 15 min | `assets/plans/plan-01.png`… |
@@ -88,6 +91,13 @@ Présente les deux voies en 2 lignes chacune, et fais-la choisir :
   vraie personne ni de marque tierce ; mention « Image virtuelle » si nécessaire ; musique libre de droits ; aucune
   information confidentielle.
 - Mets `suivi.md` à jour.
+
+## Missions bonus (si la pub est exportée avant 45 minutes)
+
+1. **La version 15 secondes** : on garde les meilleurs plans, pour un format plus court.
+2. **Les sous-titres** : sous-titres lisibles sans le son, aux couleurs de la DA.
+3. **L'affiche** : une image fixe tirée de la pub, au format story, avec l'accroche et l'appel à l'action.
+4. **La critique** : tu joues une directrice marketing exigeante et tu donnes 3 retours précis ; elle en applique un.
 
 ## 6. La démo (4 min)
 

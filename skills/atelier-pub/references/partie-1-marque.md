@@ -3,7 +3,9 @@
 À la fin, elle a un vrai dossier de projet : la marque décrite, sa direction artistique en image, et le script de sa
 publicité, prêt à être fabriqué en partie 2.
 
-| Étape | Durée | Ce qui sort |
+Les durées sont des repères pour toi : ne les annonce pas. Regarde l'heure à la fin de chaque étape (voir SKILL.md).
+
+| Étape | Repère | Ce qui sort |
 |---|---|---|
 | 1. La marque et le dossier | 4 min | le dossier, `AGENTS.md`, `CLAUDE.md`, `suivi.md` |
 | 2. L'identité | 8 min | `marque/identite.md` |
@@ -33,28 +35,40 @@ Une question à la fois, avec des propositions :
 1. Ce que vend la marque, en une phrase.
 2. Pourquoi elle existe (sa mission), au-delà de vendre.
 3. Trois valeurs (propose une liste de 8, elle en choisit 3).
-4. Ce qui la rend différente des autres (sa promesse). Propose 3 formulations courtes.
+4. ✍️ Ce qui la rend différente des autres (sa promesse) : elle l'écrit d'abord en une phrase, puis tu proposes 2
+   versions plus courtes et plus fortes.
 5. Pour une vraie marque : 2 ou 3 concurrents. Pour une fictive : propose-en 2 plausibles.
 
 Écris `marque/identite.md` (gabarit `gabarits/identite.md`). Montre la promesse et les 3 valeurs.
 
+**Défi de l'étape (si en avance)** : « Explique ta marque à un enfant de 10 ans en une phrase. » Elle l'écrit, tu
+commentes : si un enfant comprend, la pub sera claire.
+
 ## 3. La cible (7 min)
 
-1. Qui est la personne visée : âge, situation, ville, une journée type. Propose un persona avec un prénom.
+1. ✍️ Qui est la personne visée : elle la décrit d'abord en 2 lignes (âge, situation, une journée type). Tu en fais
+   un persona avec un prénom, et tu lui demandes ce qu'elle change.
 2. Ce dont elle a besoin, ce qui l'agace aujourd'hui.
 3. Ce qui pourrait la faire hésiter à acheter (2 freins).
 4. Où elle passe du temps (réseaux, lieux, médias).
 
 Écris `marque/cible.md`. Montre le persona en 4 lignes.
 
+**Défi de l'étape (si en avance)** : l'interview. Tu joues le persona ; elle lui pose 3 questions (« qu'est-ce qui
+t'agace quand tu achètes… ? »). Réponds en restant dans le personnage, puis ajoute dans `cible.md` ce qu'elle a appris.
+
 ## 4. Le ton de voix (6 min)
 
 1. Propose 3 personnalités de ton, avec la même phrase écrite dans chacune (par exemple : complice et drôle ; posé et
    expert ; chaleureux et poétique). Elle choisit, ou mélange.
 2. Ce qu'on dit toujours, ce qu'on ne dit jamais (tutoiement ou vouvoiement, emojis ou non, mots interdits).
-3. Écris 3 phrases d'exemple dans ce ton ; elle en garde une, tu corriges les autres d'après son retour.
+3. ✍️ Elle écrit elle-même une phrase d'exemple dans ce ton (une story, une réponse à un client). Tu la commentes, tu
+   en proposes 2 autres ; elle garde ses préférées.
 
 Écris `marque/ton-de-voix.md`.
+
+**Défi de l'étape (si en avance)** : « La même phrase dans le ton d'un concurrent. » Elle voit tout de suite ce qui
+distingue sa marque.
 
 ## 5. La direction artistique (12 min)
 
@@ -71,11 +85,14 @@ couleurs, les polices (liens Google Fonts), le nom, la promesse, les 3 mots d'am
 description du style d'image. Ouvre-la dans le navigateur. Demande : « Ça te ressemble ? Qu'est-ce que tu changes ? »
 Une seule passe de corrections, puis on avance.
 
+**Défi de l'étape (si en avance)** : elle cherche une vraie image qui a l'ambiance de sa marque (une photo, une affiche,
+une pub qu'elle aime), te la décrit, et tu ajustes la planche pour s'en rapprocher.
+
 ## 6. Le brief de la pub (7 min)
 
 1. L'objectif : faire connaître, faire essayer, faire acheter, faire venir… (une seule chose).
 2. Le réseau et le format : par défaut une vidéo verticale 9:16 de 20 à 30 secondes (Reels, TikTok, Shorts).
-3. Le message unique : la seule chose que la cible doit retenir. Propose 3 formulations.
+3. ✍️ Le message unique : la seule chose que la cible doit retenir. Elle l'écrit d'abord ; tu proposes 2 versions.
 4. L'idée de la pub (le concept) : propose 3 idées très différentes en 2 lignes chacune (par exemple : avant / après,
    une situation du quotidien qui tourne mal puis bien, un mini-sketch, une démonstration
    produit en gros plan). Elle choisit.
@@ -87,11 +104,28 @@ Une seule passe de corrections, puis on avance.
 
 1. Écris un script de 5 à 8 plans pour 20 à 30 secondes, dans le ton de voix : pour chaque plan, la durée, ce qu'on voit,
    la voix off (ou rien), le texte à l'écran (5 mots maximum), le son.
-2. Les 2 premières secondes doivent accrocher : propose 2 accroches et fais-la choisir.
-3. Montre le script sous forme de tableau. Une passe de corrections.
+2. ✍️ Les 2 premières secondes doivent accrocher : elle propose son accroche d'abord, tu en proposes 2 autres, elle
+   choisit.
+3. Montre le script sous forme de tableau. Puis le test du chrono : elle lit la voix off à voix haute, chronomètre en
+   main (sur son téléphone), et te donne le temps. Plus de 30 secondes : on coupe ensemble. Une passe de corrections.
 4. Écris `campagne/script.md`, puis `campagne/storyboard.md` : pour chaque plan, une consigne (prompt) prête à coller
    dans un générateur d'images, en anglais ET en français, qui reprend la palette, la lumière et le style de la charte,
    au format vertical. Pas de vraie personne connue, pas de logo d'une autre marque.
+
+## Missions bonus (si toutes les étapes sont finies avant 50 minutes)
+
+Propose-les une par une, dans cet ordre, en disant que c'est du bonus. Arrête-toi à l'heure.
+
+1. **Le test du persona (8 min)** : tu joues le persona et tu découvres le script comme si tu le voyais sur ton
+   téléphone. Tu réagis honnêtement : j'ai compris ? je scrolle ? Elle corrige le script d'après ta réaction.
+2. **Le piège (5 min)** : elle te demande un chiffre précis sur sa marque (chiffre d'affaires, nombre de clients). Si
+   c'est une marque inventée, ou si l'info n'est pas publique, tu dois dire que tu ne sais pas, plutôt qu'inventer.
+   Montre-lui où elle aurait pu se faire avoir, et le réflexe : demander la source.
+3. **Ta marque en 3 slides (10 min)** : crée `marque/presentation.html`, 3 slides plein écran aux couleurs et polices
+   de la DA (qui on est, pour qui, la pub qu'on prépare), et ouvre-la. Elle pourra la montrer en démo.
+4. **Prends de l'avance sur l'atelier 2 (10 min et plus)** : pour le premier plan du storyboard, elle colle la consigne
+   d'image dans Gemini ou ChatGPT, regarde le résultat, et vous corrigez la consigne ensemble jusqu'à une image qui
+   colle à la DA. Elle l'enregistre dans `assets/plans/plan-01.png`.
 
 ## 8. Le bilan (2 min)
 
