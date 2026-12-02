@@ -5,6 +5,10 @@ publicité, prêt à être fabriqué en partie 2.
 
 Les durées sont des repères pour toi : ne les annonce pas. Regarde l'heure à la fin de chaque étape (voir SKILL.md).
 
+**Un échange par étape** (voir SKILL.md) : toutes les questions numérotées d'une étape partent dans un seul message, et
+quand elle répond, tu écris le fichier et tu poses aussitôt les questions de l'étape suivante. La partie entière tient
+en une dizaine d'échanges.
+
 | Étape | Repère | Ce qui sort |
 |---|---|---|
 | 1. La marque et le dossier | 4 min | le dossier, `AGENTS.md`, `CLAUDE.md`, `suivi.md` |
@@ -18,12 +22,13 @@ Les durées sont des repères pour toi : ne les annonce pas. Regarde l'heure à 
 
 ## 1. La marque et le dossier (4 min)
 
-- Question 1 : « Tu travailles sur une marque **fictive** (on l'invente ensemble) ou sur **une vraie marque** (celle de
-  ton entreprise d'alternance, par exemple) ? »
-- Fictive : demande un secteur qui lui plaît (propose cosmétique, café, sport, mode seconde main, appli), puis propose
-  3 noms avec une phrase chacun. Elle choisit ou invente.
-- Vraie : demande le nom et le site. Rappel en une phrase : uniquement des informations publiques. Si tu as la
-  recherche web, lis le site et résume en 3 lignes ce que tu as compris ; elle corrige.
+- Premier message, en une fois : 1. marque **fictive** (on l'invente) ou **vraie** (celle de son entreprise
+  d'alternance, par exemple) ? 2. si fictive : le secteur qui lui plaît (propose cosmétique, café, sport, mode seconde
+  main, appli) et, si elle en a un, un nom ; si vraie : le nom et le site. Rappel en une phrase : pour une vraie marque,
+  uniquement des informations publiques.
+- Fictive sans nom : dans ta réponse, propose 3 noms avec une phrase chacun ; elle choisit en répondant à l'étape 2.
+  Vraie : si tu as la recherche web, lis le site et résume en 3 lignes ce que tu as compris ; elle corrige en répondant
+  à l'étape 2.
 - Crée `~/Documents/atelier-pub/<nom>/` avec les sous-dossiers, `CLAUDE.md` (une ligne `@AGENTS.md`), `AGENTS.md`
   depuis `gabarits/AGENTS.md` (juste le nom pour l'instant) et `suivi.md` depuis `gabarits/suivi.md`.
 - Montre l'arborescence créée, et explique en 2 phrases : `AGENTS.md` est la mémoire du projet, lue à chaque session ;
@@ -31,7 +36,7 @@ Les durées sont des repères pour toi : ne les annonce pas. Regarde l'heure à 
 
 ## 2. L'identité (8 min)
 
-Une question à la fois, avec des propositions :
+Toutes ces questions dans un seul message, avec des propositions :
 1. Ce que vend la marque, en une phrase.
 2. Pourquoi elle existe (sa mission), au-delà de vendre.
 3. Trois valeurs (propose une liste de 8, elle en choisit 3).
@@ -54,8 +59,9 @@ commentes : si un enfant comprend, la pub sera claire.
 
 Écris `marque/cible.md`. Montre le persona en 4 lignes.
 
-**Défi de l'étape (si en avance)** : l'interview. Tu joues le persona ; elle lui pose 3 questions (« qu'est-ce qui
-t'agace quand tu achètes… ? »). Réponds en restant dans le personnage, puis ajoute dans `cible.md` ce qu'elle a appris.
+**Défi de l'étape (si en avance)** : l'interview. Tu joues le persona ; elle lui pose 3 questions d'un coup (« qu'est-ce
+qui t'agace quand tu achètes… ? »). Réponds aux trois en restant dans le personnage, puis ajoute dans `cible.md` ce
+qu'elle a appris.
 
 ## 4. Le ton de voix (6 min)
 

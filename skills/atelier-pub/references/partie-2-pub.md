@@ -10,6 +10,10 @@ cible, 5 couleurs, script de 5 plans) avant de continuer.
 Les durées sont des repères pour toi : ne les annonce pas. Note l'heure de début de la partie 2 dans `suivi.md` et
 regarde l'heure à la fin de chaque étape (voir SKILL.md).
 
+**Un échange par étape** (voir SKILL.md) : donne tout ce qu'il faut pour l'étape en un seul message (toutes les consignes
+d'image, toute la marche à suivre dans CapCut), puis laisse-la travailler. Elle revient quand c'est fait ou quand elle
+bloque.
+
 | Étape | Repère | Ce qui sort |
 |---|---|---|
 | 1. Le choix du montage | 3 min | la voie choisie dans `suivi.md` |
@@ -32,7 +36,8 @@ Présente les deux voies en 2 lignes chacune, et fais-la choisir :
 
 ## 2. Les visuels (15 min)
 
-1. Pour chaque plan du storyboard, donne la consigne (prompt) prête à coller, une par une. Outils conseillés, au choix :
+1. Donne en un seul message les consignes (prompts) de tous les plans du storyboard, prêtes à coller, numérotées.
+   Outils conseillés, au choix :
    **Gemini** (génération d'images intégrée), **ChatGPT** (images), ou **Canva** (Magic Media). Format vertical 9:16.
 2. Elle génère, choisit, et enregistre chaque image dans `assets/plans/` sous le nom `plan-01.png`, `plan-02.png`…
    (dis-lui exactement où cliquer pour enregistrer, et vérifie avec `ls` que les fichiers sont là).
@@ -62,7 +67,8 @@ Présente les deux voies en 2 lignes chacune, et fais-la choisir :
 1. Écris `campagne/plan-de-montage.md` : un tableau, une ligne par plan, avec le temps de début et de fin, le fichier
    à placer, le mouvement (zoom lent, glissé…), le texte à l'écran (police et couleur de la charte, position), la
    transition, et ce que fait le son (voix, musique plus forte ou plus basse).
-2. Guide-la dans CapCut, étape par étape, en attendant qu'elle dise « c'est fait » à chaque fois :
+2. Donne-lui en un seul message toute la marche à suivre dans CapCut, en liste numérotée ; elle revient quand c'est
+   fait ou dès qu'elle bloque (en disant à quel numéro) :
    nouveau projet au format 9:16 ; importer `assets/plans` et `assets/son` ; poser les plans dans l'ordre et régler leur
    durée ; ajouter la voix off puis la musique (musique baissée sous la voix) ; ajouter les textes avec les couleurs de
    la charte (donne les codes hex) ; sous-titres automatiques si voix off ; logo ou nom de la marque à la fin avec l'appel
